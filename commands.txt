@@ -1,0 +1,6 @@
+Init:-
+pip install pipenv
+pipenv shell
+django-admin startproject testDjango .
+
+
